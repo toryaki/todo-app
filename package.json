@@ -1,11 +1,11 @@
 {
   "name": "todo-app",
   "version": "1.0.0",
-  "homepage": "https://ToryDeutsch.github.io/todo-app",
+  "homepage": "https://toryaki.github.io/todo-app",
   "main": "index.js",
   "scripts": {
     "predeploy": "npx expo export -p web",
-    "deploy": "gh-pages -d dist",
+    "deploy": "gh-pages --nojekyll -d dist",
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
